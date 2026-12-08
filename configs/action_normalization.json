@@ -1,0 +1,40 @@
+{
+  "_description": "Maps raw recommended_action strings to canonical action labels. Each entry has 'triggers' list for fuzzy matching. Unmatched actions fall through to 'other_action'.",
+
+  "accept": {
+    "triggers": ["accept", "accept as is", "recommend acceptance", "publish as is", "should be accepted", "strong accept"]
+  },
+  "minor_revision": {
+    "triggers": ["minor revision", "small changes", "minor edits", "minor modifications", "small revisions", "minor revision"]
+  },
+  "major_revision": {
+    "triggers": ["major revision", "substantial revision", "significant changes", "rewrite", "major modifications", "major revision"]
+  },
+  "reject": {
+    "triggers": ["reject", "reject as is", "not suitable", "do not publish", "should be rejected", "strong reject", "weak reject"]
+  },
+  "clarify": {
+    "triggers": ["clarify", "provide clarification", "needs clarification", "explain", "provide more details", "clarification needed"]
+  },
+  "additional_experiments": {
+    "triggers": ["additional experiments", "more experiments", "further experiments", "additional validation", "run more tests", "additional experiment"]
+  },
+  "strengthen_evidence": {
+    "triggers": ["strengthen evidence", "more evidence", "stronger evidence", "additional evidence", "support claims", "strengthen the evidence"]
+  },
+  "improve_reproducibility": {
+    "triggers": ["improve reproducibility", "release code", "provide code", "reproducibility", "share data", "release data"]
+  },
+  "improve_presentation": {
+    "triggers": ["improve presentation", "improve writing", "better organization", "clarify writing", "restructure", "improve clarity"]
+  },
+  "address_limitations": {
+    "triggers": ["address limitations", "discuss limitations", "acknowledge limitations", "discuss weaknesses", "limitations section"]
+  },
+  "compare_baselines": {
+    "triggers": ["compare baselines", "add baselines", "stronger baselines", "compare with prior work", "compare to existing methods", "comparison with baselines"]
+  },
+  "other_action": {
+    "triggers": []
+  }
+}

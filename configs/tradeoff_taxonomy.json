@@ -1,0 +1,80 @@
+{
+  "_description": "Controlled tradeoff taxonomy based on analysis of 9321 unique free-text tradeoff labels from eLife peer review data. Categories ordered by trigger specificity — specific triggers first, generic triggers last — to minimize greedy-match misclassification. Unmatched entries fall through to 'other_tradeoff'.",
+
+  "correlation_vs_causation": {
+    "name": "Correlation / Descriptive vs. Causal / Mechanistic",
+    "triggers": ["correlation", "causal", "causation", "mechanistic", "correlative"]
+  },
+  "theoretical_vs_empirical": {
+    "name": "Theoretical Insight vs. Empirical / Experimental Validation",
+    "triggers": ["theoretical", "theoretical vs", "theory vs", "theory and experiment"]
+  },
+  "biological_realism_vs_abstraction": {
+    "name": "Biological / Physical Realism vs. Model Abstraction",
+    "triggers": ["biological", "realism", "biologically", "physiological"]
+  },
+  "speed_vs_accuracy": {
+    "name": "Computational Speed / Efficiency vs. Accuracy",
+    "triggers": ["speed vs accuracy", "efficiency vs accuracy", "speed", "efficiency"]
+  },
+  "control_vs_ecological_validity": {
+    "name": "Experimental Control vs. Ecological / Real-World Validity",
+    "triggers": ["control vs", "ecological", "ecological validity", "experimental control"]
+  },
+  "sample_size_vs_scope": {
+    "name": "Sample Size / Statistical Power vs. Study Scope",
+    "triggers": ["sample size", "small sample", "sample"]
+  },
+  "robustness_vs_sensitivity": {
+    "name": "Robustness vs. Sensitivity to Parameters / Assumptions",
+    "triggers": ["robustness", "sensitivity", "robustness vs"]
+  },
+  "cost_vs_benefit": {
+    "name": "Resource Cost / Effort vs. Scientific Benefit / Gain",
+    "triggers": ["cost vs", "cost benefit", "cost", "resource", "expensive"]
+  },
+  "incremental_vs_transformative": {
+    "name": "Incremental Contribution vs. Transformative Advance",
+    "triggers": ["incremental", "incremental vs", "transformative"]
+  },
+  "transparency_vs_comprehensiveness": {
+    "name": "Transparency / Reproducibility vs. Comprehensiveness",
+    "triggers": ["transparency", "reproducibility", "reproducible"]
+  },
+  "novelty_vs_rigor": {
+    "name": "Novelty vs. Methodological Rigor / Validation",
+    "triggers": ["novelty", "innovation", "novelty vs"]
+  },
+  "scope_vs_depth": {
+    "name": "Scope / Breadth vs. Depth of Analysis",
+    "triggers": ["scope vs depth", "breadth vs depth", "scope", "depth", "completeness", "complete vs"]
+  },
+  "clarity_vs_technical_depth": {
+    "name": "Clarity / Presentation vs. Technical Depth / Complexity",
+    "triggers": ["clarity", "presentation", "writing", "readability"]
+  },
+  "complexity_vs_simplicity": {
+    "name": "Model / Method Complexity vs. Simplicity",
+    "triggers": ["complexity", "simplicity vs", "simple vs complex", "simplification"]
+  },
+  "generalizability_vs_specificity": {
+    "name": "Generalizability vs. Domain / Context Specificity",
+    "triggers": ["generalizability", "generalize", "specificity", "domain specific", "general vs", "in vitro", "in vivo"]
+  },
+  "quantitative_vs_qualitative": {
+    "name": "Quantitative Precision vs. Qualitative Insight",
+    "triggers": ["quantitative", "qualitative", "precision", "qualitative vs"]
+  },
+  "methodology_vs_impact": {
+    "name": "Methodological Limitations vs. Scientific Impact / Significance",
+    "triggers": ["methodolog", "limitation", "limitations"]
+  },
+  "evidence_vs_claim_strength": {
+    "name": "Evidence Strength vs. Claim / Conclusion Strength",
+    "triggers": ["evidence", "validation", "validated", "validating", "preliminary", "over-interpret", "off-target"]
+  },
+  "other_tradeoff": {
+    "name": "Other Tradeoff Consideration",
+    "triggers": []
+  }
+}

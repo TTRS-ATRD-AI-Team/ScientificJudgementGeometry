@@ -1,0 +1,45 @@
+seed: 42
+
+years: [2020, 2021, 2022, 2023, 2024, 2025, 2026]
+
+paths:
+  raw_dir: data/temporal/raw
+  prepared_dir: artifacts/temporal/prepared
+  extracted_dir: artifacts/temporal/extracted
+  embeddings_dir: artifacts/temporal/embeddings
+  output_dir: artifacts/temporal/results
+
+sampling:
+  accept_only: true
+  full_papers_per_year: 1000000
+  full_accept_target: 1000000
+  full_reject_target: 0
+  reviews_per_paper: 3
+  min_review_words: 80
+
+extraction:
+  taxonomy: configs/concern_taxonomy.json
+  action_map: configs/action_normalization.json
+  tradeoff_map: configs/tradeoff_taxonomy.json
+  cache_dir: artifacts/temporal/extraction_cache
+  llm_timeout: 30
+  llm_max_retries: 3
+  machine_learning_domain_label: Machine Learning
+
+encoding:
+  checkpoint: artifacts/checkpoints/full/best.pt
+  residualizer: artifacts/representations/full/domain_residualizer.npz
+  batch_size: 32
+  device: auto
+
+analysis:
+  bootstrap_iterations: 1000
+  knn_primary_k: 10
+  knn_robustness_k: [5, 20]
+  rare_label_threshold: 2
+  centered_year_reference: 2020
+
+groups:
+  pre: [2020, 2021, 2022]
+  transition: [2023]
+  post: [2024, 2025, 2026]

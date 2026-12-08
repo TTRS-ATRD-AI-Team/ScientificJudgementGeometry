@@ -1,0 +1,25 @@
+[project]
+name = "scientific-judgment-geometry-reproducibility"
+version = "1.0.0"
+description = "Paper-only reproducibility code for Scientific Judgment Geometry."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "accelerate>=0.30",
+    "numpy>=1.26,<2.0",
+    "openai>=1.30",
+    "python-dotenv>=1.0",
+    "pyyaml>=6.0",
+    "scikit-learn>=1.4",
+    "scipy>=1.10",
+    "torch>=2.2",
+    "tqdm>=4.66",
+    "transformers>=4.41,<5.0",
+]
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]

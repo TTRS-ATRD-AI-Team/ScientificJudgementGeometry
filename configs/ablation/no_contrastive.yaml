@@ -1,0 +1,32 @@
+seed: 13
+model:
+  backbone_name: allenai/scibert_scivocab_uncased
+  max_length: 512
+  projection_dim: 256
+  dropout: 0.1
+  freeze_backbone: false
+training:
+  output_dir: artifacts/checkpoints/ablation/no_contrastive
+  log_dir: artifacts/logs/ablation/no_contrastive
+  batch_size: 16
+  epochs: 15
+  learning_rate: 2.0e-5
+  weight_decay: 0.01
+  mixed_precision: fp16
+  resume_from: null
+  num_workers: 4
+  save_epoch_checkpoints: false
+losses:
+  contrastive: 0.0
+  concern: 0.8
+  criterion: 1.2
+  tradeoff: 1.0
+  recommended_action: 0.1
+  domain: 0.5
+  separation: 0.5
+  contrastive_temperature: 0.07
+  concern_sim_weight: 1.0
+  criterion_sim_weight: 1.2
+  tradeoff_sim_weight: 1.5
+  action_sim_weight: 0.0
+  judgment_similarity_threshold: 0.5

@@ -1,0 +1,253 @@
+{
+  "_description": "Cross-discipline concern taxonomy for scientific judgment geometry. Each concern type has cross-domain examples to facilitate alignment.",
+
+  "evidence_insufficient_controls": {
+    "name": "Insufficient experimental controls or comparisons",
+    "category": "Evidence",
+    "description": "The study lacks adequate control conditions, comparison groups, or baselines to isolate the claimed effect.",
+    "cross_domain_examples": {
+      "ML": "Missing ablation experiments or baseline comparisons",
+      "Chemistry": "Missing control reactions or blank experiments",
+      "Biology": "Missing control group or validation cohort",
+      "Geoscience": "Missing control sites or baseline measurements"
+    }
+  },
+  "evidence_small_sample": {
+    "name": "Small sample size or insufficient data",
+    "category": "Evidence",
+    "description": "Results are based on too few samples, datasets, runs, or participants to support the claimed conclusions.",
+    "cross_domain_examples": {
+      "ML": "Results on too few datasets or too few training runs",
+      "Biology": "Small N, insufficient statistical power",
+      "SocialScience": "Limited survey respondents or narrow demographic"
+    }
+  },
+  "evidence_no_error_bars": {
+    "name": "Missing error bars or statistical significance",
+    "category": "Evidence",
+    "description": "Quantitative results lack measures of uncertainty, statistical tests, or confidence intervals.",
+    "cross_domain_examples": {
+      "ML": "No standard deviation across random seeds",
+      "Biology": "No error bars on experimental measurements",
+      "Physics": "No systematic uncertainty analysis"
+    }
+  },
+  "evidence_weak_evaluation": {
+    "name": "Weak or inappropriate evaluation",
+    "category": "Evidence",
+    "description": "The evaluation methodology does not adequately test the claims made in the paper.",
+    "cross_domain_examples": {
+      "ML": "Using only synthetic data or toy problems",
+      "Medicine": "Using only healthy volunteers for a clinical claim",
+      "Chemistry": "Testing only under ideal conditions"
+    }
+  },
+  "evidence_overclaim": {
+    "name": "Claims not supported by evidence",
+    "category": "Evidence",
+    "description": "The conclusions drawn exceed what the presented evidence can support.",
+    "cross_domain_examples": {
+      "ML": "Claiming state-of-the-art without proper comparison",
+      "Biology": "Inferring causation from correlational data",
+      "Geoscience": "Extrapolating local findings to global scale"
+    }
+  },
+
+  "method_unclear_protocol": {
+    "name": "Unclear or incomplete methodology",
+    "category": "Methodology",
+    "description": "The experimental or computational protocol is insufficiently described for replication.",
+    "cross_domain_examples": {
+      "ML": "Missing hyperparameters, architecture details, or training recipe",
+      "Chemistry": "Reaction conditions not fully specified",
+      "Biology": "Protocol details omitted or ambiguous"
+    }
+  },
+  "method_no_reproducibility": {
+    "name": "Missing reproducibility details",
+    "category": "Methodology",
+    "description": "Code, data, materials, or protocols needed for reproducibility are not provided.",
+    "cross_domain_examples": {
+      "ML": "Code not released or incomplete",
+      "Biology": "Strains, plasmids, or reagents not deposited",
+      "Chemistry": "Synthetic procedures not detailed, spectra not provided"
+    }
+  },
+  "method_questionable_metric": {
+    "name": "Questionable choice of metrics or analysis",
+    "category": "Methodology",
+    "description": "The metrics, analyses, or statistical methods chosen are inappropriate for the research question.",
+    "cross_domain_examples": {
+      "ML": "Using accuracy for imbalanced data",
+      "Biology": "Inappropriate statistical test for the data structure",
+      "SocialScience": "Not correcting for multiple comparisons"
+    }
+  },
+  "method_confounding": {
+    "name": "Unaddressed confounding factors",
+    "category": "Methodology",
+    "description": "There are uncontrolled variables that could plausibly explain the observed results.",
+    "cross_domain_examples": {
+      "ML": "Model size confounded with architecture changes",
+      "Biology": "Batch effects not accounted for",
+      "Medicine": "Selection bias in patient cohorts"
+    }
+  },
+  "method_sensitivity_untested": {
+    "name": "Sensitivity to parameters or assumptions untested",
+    "category": "Methodology",
+    "description": "The robustness of results to reasonable variations in parameters, assumptions, or preprocessing is not examined.",
+    "cross_domain_examples": {
+      "ML": "Hyperparameter sensitivity not explored",
+      "ClimateScience": "Model sensitivity to parameterization schemes not assessed",
+      "Economics": "Robustness to alternative model specifications not shown"
+    }
+  },
+
+  "soundness_logical_flaw": {
+    "name": "Logical flaw or incorrect reasoning",
+    "category": "Soundness",
+    "description": "The argument or derivation contains a logical error, circular reasoning, or incorrect inference.",
+    "cross_domain_examples": {
+      "ML": "Incorrect proof or derivation",
+      "All": "Circular reasoning or begging the question"
+    }
+  },
+  "soundness_unsupported_claim": {
+    "name": "Unsupported factual claim",
+    "category": "Soundness",
+    "description": "A factual claim is made without citation or evidence.",
+    "cross_domain_examples": {
+      "All": "Asserting a claim without supporting reference or data"
+    }
+  },
+  "soundness_assumption_invalid": {
+    "name": "Invalid or unrealistic assumptions",
+    "category": "Soundness",
+    "description": "The work relies on assumptions that are not justified or are unlikely to hold in practice.",
+    "cross_domain_examples": {
+      "ML": "Assuming i.i.d. data when dependencies exist",
+      "Economics": "Assuming perfect rationality",
+      "Physics": "Using linear approximations in nonlinear regime"
+    }
+  },
+
+  "novelty_incremental": {
+    "name": "Incremental contribution",
+    "category": "Novelty",
+    "description": "The contribution is a marginal extension of existing work without sufficient novelty.",
+    "cross_domain_examples": {
+      "ML": "Applying existing method to new dataset without methodological advance",
+      "Chemistry": "Minor modification of known synthesis",
+      "Biology": "Confirming known result in slightly different system"
+    }
+  },
+  "novelty_insufficient_differentiation": {
+    "name": "Insufficient differentiation from prior work",
+    "category": "Novelty",
+    "description": "The paper does not adequately distinguish its contributions from existing published work.",
+    "cross_domain_examples": {
+      "All": "Missing or inadequate literature review and comparison"
+    }
+  },
+  "novelty_limited_generalizability": {
+    "name": "Limited generalizability",
+    "category": "Novelty",
+    "description": "The findings are unlikely to generalize beyond the specific setting studied.",
+    "cross_domain_examples": {
+      "ML": "Method tuned to one dataset or architecture",
+      "Biology": "Results only in one cell line or model organism",
+      "Medicine": "Single-center study with narrow inclusion criteria"
+    }
+  },
+
+  "clarity_unclear_motivation": {
+    "name": "Unclear motivation or problem statement",
+    "category": "Clarity",
+    "description": "The research motivation, problem statement, or research question is not clearly articulated.",
+    "cross_domain_examples": {
+      "All": "Reader cannot understand why this work was done or what gap it fills"
+    }
+  },
+  "clarity_poor_presentation": {
+    "name": "Poor writing or presentation quality",
+    "category": "Clarity",
+    "description": "The paper is difficult to follow due to writing quality, organization, or presentation.",
+    "cross_domain_examples": {
+      "All": "Grammatical errors, unclear figures, poor structure, inconsistent notation"
+    }
+  },
+  "clarity_missing_definitions": {
+    "name": "Missing definitions or ambiguous terminology",
+    "category": "Clarity",
+    "description": "Key terms, variables, or concepts are used without clear definition.",
+    "cross_domain_examples": {
+      "All": "Technical terms used inconsistently or without definition"
+    }
+  },
+  "clarity_unclear_figures": {
+    "name": "Figures or tables are unclear or misleading",
+    "category": "Clarity",
+    "description": "Visual presentation of data is confusing, incomplete, or potentially misleading.",
+    "cross_domain_examples": {
+      "All": "Missing axis labels, inappropriate scales, cherry-picked visualization ranges"
+    }
+  },
+
+  "impact_limited_significance": {
+    "name": "Limited practical or theoretical significance",
+    "category": "Impact",
+    "description": "The findings have limited impact on the field or on practical applications.",
+    "cross_domain_examples": {
+      "ML": "Improvement too small to matter in practice",
+      "Biology": "Finding with no clear biological relevance",
+      "Engineering": "Solution that is impractical to deploy"
+    }
+  },
+  "impact_narrow_scope": {
+    "name": "Narrow scope or applicability",
+    "category": "Impact",
+    "description": "The work addresses a problem of narrow interest within the field.",
+    "cross_domain_examples": {
+      "All": "Results only relevant to a very specific sub-community"
+    }
+  },
+  "impact_missing_limitations": {
+    "name": "Missing discussion of limitations",
+    "category": "Impact",
+    "description": "The paper does not discuss its own limitations, boundary conditions, or failure modes.",
+    "cross_domain_examples": {
+      "All": "No limitations section or honest discussion of when the approach fails"
+    }
+  },
+  "impact_missing_broader_context": {
+    "name": "Missing connection to broader context",
+    "category": "Impact",
+    "description": "The work is not situated within the broader scientific context or its implications are not discussed.",
+    "cross_domain_examples": {
+      "All": "No discussion of how this advances the field or relates to real-world problems"
+    }
+  },
+
+  "ethics_unaddressed": {
+    "name": "Ethical concerns unaddressed",
+    "category": "Ethics",
+    "description": "The work raises ethical issues that are not acknowledged or addressed.",
+    "cross_domain_examples": {
+      "ML": "Dual-use potential, bias amplification, environmental cost",
+      "Biology": "Ethics approval not stated, animal welfare concerns",
+      "Medicine": "Patient consent, data privacy, clinical trial registration",
+      "SocialScience": "Participant protection, informed consent"
+    }
+  },
+  "ethics_data_privacy": {
+    "name": "Data privacy or consent concerns",
+    "category": "Ethics",
+    "description": "The use of data raises privacy, consent, or terms-of-use concerns.",
+    "cross_domain_examples": {
+      "ML": "Training on data without appropriate consent or license",
+      "Medicine": "Patient data used without explicit research consent",
+      "SocialScience": "Identifiable personal information published"
+    }
+  }
+}
