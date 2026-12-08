@@ -1,18 +1,5 @@
 # Scientific Judgment Geometry
 
-Minimal reproducibility code for the AAAI 2027 submission.
-
-This archive contains only the code and configuration files needed to reproduce the experiments reported in the paper. It intentionally excludes:
-
-- raw or processed datasets;
-- dataset collection or download code;
-- trained parameters and checkpoints;
-- cached embeddings and other generated artifacts;
-- plotting code and paper figures;
-- unit tests and smoke-test utilities;
-- exploratory, failed, pilot, or unreported experiments;
-- paper sources and auxiliary Markdown reports.
-
 All commands below must be run from the repository root.
 
 ## 1. Repository layout
@@ -486,16 +473,3 @@ At rank 20, the audited local-minus-global advantages are 0.1265,
 | no domain separation | 38 | 0.985 | -0.700 | 0.984 |
 | contrastive + domain only | 9 | 0.753 | -0.639 | 0.973 |
 
-## 11. Reproducibility notes
-
-- Keep the cleaned episode order fixed across all runs.
-- Use the same cleaned file for full-model and ablation training.
-- Preserve row alignment between raw episodes and source documents, join
-  cleaned episodes by exact episode ID, and keep resolved paper groups
-  disjoint in the direct-readout split.
-- Do not use raw `z_J` for the geometry and transfer tables; those experiments use the domain-residualized reference frame.
-- Do not residualize the direct-readout `z_J`; that table intentionally measures information directly accessible in the raw trained representation.
-- For any residualized representation, subtract the stored domain
-  prediction from unnormalized `z_J` before row-wise L2 normalization.
-- All supplied configurations and evaluation scripts default to seed 13.
-- No data, trained parameters, cached representations, or precomputed results are required to be present inside this code archive.
